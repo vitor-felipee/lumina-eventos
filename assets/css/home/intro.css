@@ -1,0 +1,14 @@
+.introducao {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  padding-top: 6rem;
+}
+
+.introducao h1 {
+  margin-bottom: 5rem;
+}
+
+.introducao img {
+  height: 100%;
+  width: auto;
+}
