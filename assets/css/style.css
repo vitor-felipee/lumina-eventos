@@ -1,8 +1,11 @@
 @import url('./global/global.css');
 @import url('./utilidades/cores.css');
 @import url('./utilidades/tipografia.css');
-@import url('./utilidades/componentes.css');
+@import url('./utilidades/container.css');
+@import url('./utilidades/botao.css');
+@import url('./utilidades/card.css');
 
 @import url('./global/header.css');
 
 @import url('./home/intro.css');
+@import url('./servicos/servicos-home.css');
