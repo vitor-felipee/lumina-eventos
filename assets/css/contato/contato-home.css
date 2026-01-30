@@ -13,3 +13,9 @@
 .contato-home p {
   margin-bottom: 3.75rem;
 }
+
+@media (max-width: 800px) {
+  .contato-home p {
+    margin-bottom: 2.5rem;
+  }
+}
