@@ -3,6 +3,8 @@
   box-sizing: border-box;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
   margin-left: auto;
   margin-right: auto;
 }
@@ -21,4 +23,20 @@
 
 .botao:hover {
   background: #6622a6;
+}
+
+@media (max-width: 800px) {
+  .container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .botao {
+    display: inline-block;
+    background: var(--cor-p3);
+    color: var(--cor-1);
+    padding: 0.8rem 1rem;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
 }

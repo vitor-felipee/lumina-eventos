@@ -1,14 +1,49 @@
 .introducao {
   display: grid;
   grid-template-columns: 7fr 5fr;
-  padding-top: 6rem;
 }
 
 .introducao h1 {
-  margin-bottom: 5rem;
+  margin-bottom: 4rem;
+  position: relative;
+  padding-top: 1rem;
+}
+
+.introducao h1::before {
+  display: inline-block;
+  content: '';
+  width: 3.75rem;
+  height: 0.75rem;
+  background: var(--gradiente);
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 
 .introducao img {
   height: 100%;
   width: auto;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 800px) {
+  .introducao {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .introducao h1 {
+    margin-bottom: 2rem;
+  }
+
+  .introducao h1::before {
+    display: none;
+  }
+
+  .introducao img {
+    max-height: 12rem;
+    width: 100%;
+    border-radius: 0.25rem;
+  }
 }
