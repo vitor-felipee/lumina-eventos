@@ -1,0 +1,48 @@
+.depoimentos h2 {
+  padding-bottom: 5rem;
+  text-align: center;
+}
+
+.depoimentos-lista {
+  display: flex;
+  gap: 7rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.depoimentos-lista img {
+  max-width: 16rem;
+  border-radius: 100%;
+  border: 1px solid var(--cor-10);
+}
+
+.depoimentos-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  text-align: center;
+}
+
+.depoimentos-item blockquote {
+  font:
+    700 1.125rem/1.5 'Noto Serif',
+    serif;
+  letter-spacing: 0.02em;
+  max-width: 30ch;
+}
+
+@media (max-width: 800px) {
+  .depoimentos h2 {
+    margin-bottom: 3rem;
+  }
+
+  .depoimentos-lista {
+    gap: 4rem;
+  }
+
+  .depoimentos-item blockquote {
+    max-width: 40ch;
+  }
+}
