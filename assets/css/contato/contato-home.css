@@ -1,0 +1,15 @@
+.contato-home-bg {
+  background: var(--cor-10);
+}
+
+.contato-home {
+  text-align: center;
+}
+
+.contato-home h2 {
+  margin-bottom: 2.5rem;
+}
+
+.contato-home p {
+  margin-bottom: 3.75rem;
+}
