@@ -6,7 +6,7 @@
 .introducao h1 {
   margin-bottom: 4rem;
   position: relative;
-  padding-top: 1rem;
+  padding-top: 2rem;
 }
 
 .introducao h1::before {

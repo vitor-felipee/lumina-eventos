@@ -1,0 +1,46 @@
+.titulo-bg {
+  background: var(--cor-10);
+  box-shadow: inset 0px -8rem var(--cor-0);
+}
+
+.titulo {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 2rem;
+}
+
+.titulo-conteudo h1 {
+  margin-bottom: 2.5rem;
+  position: relative;
+  padding-top: 2rem;
+}
+
+.titulo-conteudo h1::before {
+  content: '';
+  width: 3.75rem;
+  height: 0.75rem;
+  background: var(--gradiente);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.titulo-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .titulo-bg {
+    box-shadow: none;
+  }
+
+  .titulo {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo img {
+    max-height: 10rem;
+  }
+}
