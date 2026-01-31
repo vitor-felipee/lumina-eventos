@@ -82,6 +82,12 @@
   }
 }
 
+@media (max-width: 1200px) {
+  .font-1-xl {
+    font-size: 2rem;
+  }
+}
+
 @media (max-width: 800px) {
   .font-1-xxl {
     font-size: 2.5rem;
