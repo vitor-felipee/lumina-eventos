@@ -1,21 +1,29 @@
-.contato-home-bg {
+#servicos .contato-secao-bg {
+  margin-top: -5.1rem;
+}
+
+.contato-secao-bg {
   background: var(--cor-10);
 }
 
-.contato-home {
+.contato-secao {
   text-align: center;
 }
 
-.contato-home h2 {
+.contato-secao h2 {
   margin-bottom: 2.5rem;
 }
 
-.contato-home p {
+.contato-secao p {
   margin-bottom: 3.75rem;
 }
 
 @media (max-width: 800px) {
-  .contato-home p {
+  #servicos .contato-secao-bg {
+    margin-top: 0rem;
+  }
+
+  .contato-secao p {
     margin-bottom: 2.5rem;
   }
 }
