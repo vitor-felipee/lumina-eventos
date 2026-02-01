@@ -1,0 +1,28 @@
+.eventos {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  padding-bottom: 5rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#eventos .card-conteudo a::before {
+  content: '';
+  width: 1.5rem;
+  height: 0.8rem;
+  background: url('../../img/icons/seta.svg') no-repeat;
+  right: -2.5rem;
+  top: 0.4rem;
+  position: absolute;
+}
+
+#eventos .card-conteudo a:hover:before {
+  background: url('../../img/icons/seta-b.svg') no-repeat;
+}
+
+@media (max-width: 800px) {
+  .eventos {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}

@@ -1,0 +1,26 @@
+#sobre .titulo-conteudo p {
+  margin-bottom: 1rem;
+}
+
+#sobre .titulo-conteudo {
+  padding-bottom: 6rem;
+}
+
+.sobre {
+  max-width: 1400px; /* use o mesmo valor do .container */
+}
+
+#sobre .lista-card {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 800px) {
+  #sobre .titulo-conteudo {
+    padding-bottom: 0px;
+  }
+
+  .sobre {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}

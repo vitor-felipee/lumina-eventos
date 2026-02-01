@@ -25,6 +25,10 @@
   top: 0;
 }
 
+.titulo-conteudo p {
+  max-width: 40ch;
+}
+
 .titulo-imagem img {
   width: 100%;
   height: 100%;
@@ -42,5 +46,9 @@
 
   .titulo img {
     max-height: 10rem;
+  }
+
+  .titulo-conteudo p {
+    max-width: 56ch;
   }
 }
