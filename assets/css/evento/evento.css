@@ -16,7 +16,14 @@
 
 .galeria .principal {
   grid-column: 1/-1;
+  grid-row: 1;
   min-height: 18rem;
+  max-height: 20rem;
+  width: 100%;
+}
+.galeria img:not(.principal) {
+  height: 100%;
+  width: auto; /* ajuste como quiser */
 }
 
 .evento-depoimento {
@@ -36,7 +43,7 @@
 }
 
 .evento-depoimento blockquote::before {
-  content: '"';
+  content: '“';
   color: var(--cor-6);
   position: absolute;
   font: inherit;
@@ -46,7 +53,7 @@
 }
 
 .evento-depoimento blockquote::after {
-  content: '"';
+  content: '”';
   color: var(--cor-6);
   position: absolute;
   font: inherit;
@@ -55,7 +62,7 @@
 
 @media (max-width: 1000px) {
   .evento-depoimento blockquote {
-    font-size: 1.5rem;
+    font-size: 1.75rem;
   }
 
   .evento-depoimento blockquote::after,
