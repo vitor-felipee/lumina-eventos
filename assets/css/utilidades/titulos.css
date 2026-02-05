@@ -1,12 +1,21 @@
-.titulo-bg {
+.titulo-bg,
+.titulo-2-bg {
   background: var(--cor-10);
+}
+
+.titulo-bg {
   box-shadow: inset 0px -9rem var(--cor-0);
 }
 
-.titulo {
+.titulo,
+.titulo-2 {
   display: grid;
   grid-template-columns: 7fr 5fr;
   gap: 2rem;
+}
+
+.titulo-2 {
+  grid-template-columns: 1fr;
 }
 
 .titulo-conteudo h1 {
@@ -27,6 +36,10 @@
 
 .titulo-conteudo p {
   max-width: 40ch;
+}
+
+.titulo-conteudo-2 p {
+  max-width: none;
 }
 
 .titulo-imagem img {

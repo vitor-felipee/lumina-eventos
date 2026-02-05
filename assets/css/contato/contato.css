@@ -1,15 +1,3 @@
-#contato .titulo {
-  grid-template-columns: 1fr;
-}
-
-#contato .titulo-conteudo p {
-  max-width: none;
-}
-
-#contato .titulo-bg {
-  box-shadow: none;
-}
-
 #contato {
   background: var(--cor-12);
 }
