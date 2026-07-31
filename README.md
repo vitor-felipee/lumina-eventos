@@ -1,23 +1,22 @@
-# 🎉 Lumina Eventos
+# ✨ Lumina Eventos
 
-Projeto de website institucional e landing page para uma empresa fictícia de eventos, desenvolvido com foco em **HTML semântico**, **design responsivo** e **boas práticas de UI/UX**.
+O **Lumina Eventos** é um website institucional fictício desenvolvido para uma empresa de organização de eventos. O projeto foi criado com foco em HTML semântico, responsividade e design moderno, simulando a presença digital de uma marca profissional.
 
----
+Este projeto foi desenvolvido como parte dos meus estudos em desenvolvimento frontend, aplicando conceitos de estruturação semântica, layouts responsivos, organização de estilos e criação de interfaces com foco na experiência do usuário.
 
-## 📌 Sobre o projeto
-
-A **Lumina Eventos** é uma empresa fictícia criada com o objetivo de treinar e demonstrar habilidades em **desenvolvimento front-end** e **UI Design**.  
-O projeto simula um site real de uma empresa de eventos, apresentando seus serviços, diferenciais, páginas institucionais e conteúdos legais.
+🌐 **Acesse o projeto:**  
+https://vitorfelipedev.github.io/lumina-eventos/
 
 ---
 
-## 🎯 Objetivos
+## ✨ Funcionalidades
 
-- Praticar HTML5 e CSS3
-- Trabalhar organização de estilos e componentes
-- Aplicar conceitos de UI Design e hierarquia visual
-- Criar páginas institucionais completas
-- Desenvolver um layout responsivo e moderno
+- 🎉 Apresentação institucional da empresa
+- 📖 Seções sobre a empresa e seus serviços
+- 🎯 Destaque para diferentes tipos de eventos
+- 📞 Área de contato
+- 📱 Layout totalmente responsivo
+- 🎨 Interface moderna e intuitiva
 
 ---
 
@@ -25,46 +24,41 @@ O projeto simula um site real de uma empresa de eventos, apresentando seus servi
 
 - HTML5
 - CSS3
-- JavaScript (básico)
+- JavaScript
 - Google Fonts
-- Layout responsivo
 
 ---
 
-## 📄 Páginas do site
+## 🚀 Como executar o projeto
 
-- Home
-- Sobre a empresa
-- Serviços
-  - Eventos Corporativos
-  - Casamentos
-  - Formaturas
-- Landing Page
-- Contato
-- Termos e Condições
+### 1. Clone o repositório
 
----
-
-## 🎨 Design & UI
-
-- Identidade visual consistente
-- Tipografia organizada por classes utilitárias
-- Uso de grid e espaçamentos bem definidos
-- Foco em legibilidade e clareza das informações
-
----
-
-## 📱 Responsividade
-
-O site foi desenvolvido para funcionar corretamente em:
-- Desktop
-- Tablet
-- Mobile
-
----
-
-## 📂 Como executar o projeto
-
-1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/lumina-eventos.git
+git clone https://github.com/vitorfelipedev/lumina-eventos.git
+```
+
+### 2. Acesse a pasta do projeto
+
+```bash
+cd lumina-eventos
+```
+
+### 3. Execute o projeto
+
+Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no Visual Studio Code para uma melhor experiência durante o desenvolvimento.
+
+---
+
+## 👨‍💻 Autor
+
+**Vitor Felipe**
+
+- 💼 Desenvolvedor Frontend
+- GitHub: https://github.com/vitorfelipedev
+- LinkedIn: https://www.linkedin.com/in/vitor-felipe-733892245/
+
+---
+
+## 🎯 Objetivo
+
+Este projeto foi desenvolvido para praticar a criação de páginas institucionais modernas, aplicando boas práticas de HTML semântico, CSS responsivo e organização visual da interface.
